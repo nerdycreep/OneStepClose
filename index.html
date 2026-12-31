@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>One Step Close/title>
+<title>One Step Close</title>
 <meta name="claude:search" content="A cute chocolate chip cookie mini game with a hidden note. Drag a warm cookie from a baking tray to a plate, tap to bite it, then open a sealed letter. Cozy gingham tablecloth look, for a partner or a friend.">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
 <style>
@@ -131,7 +131,7 @@ function letter(){
  const env=add('<button id="env" aria-label="Open the letter"><svg viewBox="0 0 100 70" width="100%"><rect x="1" y="1" width="98" height="68" rx="5" fill="#f7dfc0"/><path d="M2 68L42 34M98 68L58 34" stroke="#d9b589" stroke-width="1.2"/><path d="M2 3L46 40q4 3 8 0L98 3" fill="#fdecd2" stroke="#d9b589" stroke-width="1.2"/><circle cx="50" cy="40" r="11" fill="#b8475f"/><circle cx="50" cy="40" r="8" fill="none" stroke="#d9748a"/><path d="M50 45l-4.500-4.500c-3-3.500 2-7 4.500-3c2.500-4 7.500-.5 4.500 3z" fill="#ffe3e8"/></svg></button>');
  env.onclick=()=>{
   env.remove();hint('A note for you');
-  const c=add(`<div class="cover"><div class="card"><h2>${NOTE.title}</h2><p>${NOTE.to}</p><p class="body">${NOTE.text}</p><p>${NOTE.from}</p><button class="btn">Bake another</button></div></div>`);
+  const c=add(`<div class="cover"><div class="card"><h2>${NOTE.title}</h2><p class="body">${NOTE.text}</p><p>${NOTE.from}</p><button class="btn">Bake another</button></div></div>`);
   c.querySelector('button').onclick=start;
  };
 }
